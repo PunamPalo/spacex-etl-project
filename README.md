@@ -42,3 +42,9 @@ etl-spacex-project/
 ├── spacex_launches.csv   # Clean dataset (100 rows)
 ├── raw_launches.json     # Raw API backup
 └── README.md
+
+## Key Insights (892 Launches - Full History)
+- 98% success rate for completed launches
+- Falcon 9 Block 5 dominates with 775 launches (87%)
+- Only 11 failures in entire history
+- Starship program ramping up with 29 launches
